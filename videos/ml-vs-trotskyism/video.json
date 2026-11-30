@@ -1,0 +1,35 @@
+{
+  "title": "Marxism-Leninism vs Trotskyism",
+  "theme": "midnight",
+  "size": "tiktok",
+  "voice": "am_fenrir",
+  "pace": 1.15,
+  "music": true,
+  "captions": "bold",
+  "transition": "push",
+  "cover": "hook@0.6",
+  "defaults": "0.6",
+  "watermark": false,
+  "targetSeconds": 31,
+  "heard": {
+    "Five-Year": [
+      "five-year",
+      "five year"
+    ],
+    "abroad": [
+      "of broad"
+    ],
+    "fervour": [
+      "fervor"
+    ],
+    "Stall": [
+      "Stahl"
+    ],
+    "Thermidor": [
+      "Thermador"
+    ]
+  },
+  "brand": {
+    "accent": "#c8281e"
+  }
+}
