@@ -1,0 +1,161 @@
+{
+ "start": 0,
+ "log": [
+  {
+   "what": "systems",
+   "karsova": "ml",
+   "suyan": "trot",
+   "tick": 1,
+   "date": "1 Jan 1910"
+  },
+  {
+   "what": "paper",
+   "text": "The World Dispatch / 11 Aug 1910 / AT SEA / DEFEAT: THE BATTLE OF SUYAN / People’s Republic of Karsova wins a clear victory; Suyanese Workers’ State loses 0.6 squadrons.",
+   "tick": 220,
+   "date": "5 Aug 1910",
+   "shown": true
+  },
+  {
+   "what": "peace, war declared again",
+   "tick": 249,
+   "date": "30 Aug 1910"
+  },
+  {
+   "what": "paper",
+   "text": "The World Dispatch / 10 Sep 1910 / MOBILISATION / WAR WITH KARSOVA / Suyanese Workers’ State declares war on People’s Republic of Karsova. Naked aggression.",
+   "tick": 249,
+   "date": "10 Sep 1910"
+  },
+  {
+   "what": "Suyan has a million men",
+   "tick": 249,
+   "date": "10 Sep 1910"
+  },
+  {
+   "what": "peace, war declared again",
+   "tick": 519,
+   "date": "4 Jun 1911"
+  },
+  {
+   "what": "paper",
+   "text": "The World Dispatch / 10 Jun 1911 / MOBILISATION / WAR WITH KARSOVA / Suyanese Workers’ State declares war on People’s Republic of Karsova. Naked aggression.",
+   "tick": 519,
+   "date": "10 Jun 1911"
+  },
+  {
+   "what": "paper",
+   "text": "The World Dispatch / 11 Aug 1911 / AT SEA / VICTORY: THE BATTLE OF KARSOVA / Suyanese Workers’ State wins a clear victory; People’s Republic of Karsova loses 0.4 squadrons.",
+   "tick": 581,
+   "date": "12 Aug 1911"
+  },
+  {
+   "what": "paper",
+   "text": "The World Dispatch / 11 Jan 1912 / AT SEA / VICTORY: THE BATTLE OF KARSOVA / Suyanese Workers’ State wins a narrow victory; People’s Republic of Karsova loses 0.3 squadrons.",
+   "tick": 730,
+   "date": "3 Jan 1912"
+  },
+  {
+   "what": "paper",
+   "text": "The World Dispatch / 15 Jan 1912 / VICTORY / KARSOVA’S CAPITAL TAKEN / Our troops march through the capital of People’s Republic of Karsova.",
+   "tick": 735,
+   "date": "16 Jan 1912",
+   "shown": true
+  },
+  {
+   "what": "peace, war declared again",
+   "tick": 789,
+   "date": "7 Mar 1912"
+  },
+  {
+   "what": "paper",
+   "text": "The World Dispatch / 10 Mar 1912 / MOBILISATION / WAR WITH KARSOVA / Suyanese Workers’ State declares war on People’s Republic of Karsova. Naked aggression.",
+   "tick": 789,
+   "date": "10 Mar 1912"
+  },
+  {
+   "what": "paper",
+   "text": "The World Dispatch / 10 Mar 1912 / INVASION / SUYAN ATTACKED / Hesperian National State has declared war on us. The army stands to the frontier.",
+   "tick": 790,
+   "date": "11 Mar 1912"
+  },
+  {
+   "what": "paper",
+   "text": "The World Dispatch / 11 Jun 1912 / TREATY OF HESPERIA / THE STEEL ACCORD / Hesperia, Pavon, Drava and Ruthe bind themselves together against the old empires and the reds.",
+   "tick": 880,
+   "date": "11 Jun 1912"
+  },
+  {
+   "what": "paper",
+   "text": "The World Dispatch / 4 Aug 1912 / VICTORY / HESPERIA’S CAPITAL TAKEN / Our troops march through the capital of Hesperian National State.",
+   "tick": 933,
+   "date": "2 Aug 1912"
+  },
+  {
+   "what": "paper",
+   "text": "The World Dispatch / 11 Aug 1912 / AT SEA / VICTORY: THE BATTLE OF HESPERIA / Suyanese Workers’ State wins a clear victory; Hesperian National State loses 0.9 squadrons.",
+   "tick": 941,
+   "date": "2 Aug 1912"
+  },
+  {
+   "what": "paper",
+   "text": "The World Dispatch / 11 Oct 1912 / AN ALLIANCE OF THRONES / THE CONCERT OF CROWNS / Aurelia, Norvik and Irkal stand together for crown, altar and order.",
+   "tick": 1000,
+   "date": "11 Oct 1912"
+  },
+  {
+   "what": "peace, war declared again",
+   "tick": 1059,
+   "date": "10 Dec 1912"
+  },
+  {
+   "what": "paper",
+   "text": "The World Dispatch / 10 Dec 1912 / MOBILISATION / WAR WITH KARSOVA / Suyanese Workers’ State declares war on People’s Republic of Karsova. Naked aggression.",
+   "tick": 1059,
+   "date": "10 Dec 1912"
+  },
+  {
+   "what": "paper",
+   "text": "The World Dispatch / 18 Jan 1913 / VICTORY / KARSOVA’S CAPITAL TAKEN / Our troops march through the capital of People’s Republic of Karsova.",
+   "tick": 1097,
+   "date": "10 Jan 1913"
+  },
+  {
+   "what": "paper",
+   "text": "The World Dispatch / 11 Feb 1913 / AT SEA / VICTORY: THE BATTLE OF KARSOVA / Suyanese Workers’ State wins a narrow victory; People’s Republic of Karsova loses 0.2 squadrons.",
+   "tick": 1121,
+   "date": "6 Feb 1913"
+  },
+  {
+   "what": "paper",
+   "text": "The World Dispatch / 19 Mar 1913 / VICTORY / KARSOVA’S CAPITAL TAKEN / Our troops march through the capital of People’s Republic of Karsova.",
+   "tick": 1158,
+   "date": "14 Mar 1913"
+  },
+  {
+   "what": "paper",
+   "text": "The World Dispatch / 11 Aug 1913 / ANNEXATION / KARSOVA IS NO MORE / Its lands pass to Suyanese Workers’ State.",
+   "tick": 1300,
+   "date": "11 Aug 1913",
+   "shown": true
+  },
+  {
+   "what": "paper",
+   "text": "The World Dispatch / 16 Sep 1913 / ENCIRCLEMENT / THE WORLD TURNS ON SUYAN / Meridia Sovereign Corporation leads a coalition against us.",
+   "tick": 1335,
+   "date": "13 Sep 1913"
+  },
+  {
+   "what": "paper",
+   "text": "The World Dispatch / 12 Mar 1914 / CIVIL WAR / SUYAN DIVIDED / Holy State of Suyan is proclaimed and holds 50% of the country.",
+   "tick": 1511,
+   "date": "12 Mar 1914",
+   "shown": true
+  },
+  {
+   "what": "paper",
+   "text": "The World Dispatch / 13 Mar 1914 / VICTORY / SUYAN’S CAPITAL TAKEN / Our troops march through the capital of Suyanese Workers’ State.",
+   "tick": 1513,
+   "date": "12 Mar 1914"
+  }
+ ]
+}

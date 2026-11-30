@@ -1,0 +1,36 @@
+{
+  "title": "Marxism-Leninism vs Trotskyism: the war",
+  "theme": "midnight",
+  "size": "tiktok",
+  "voice": "am_fenrir",
+  "pace": 1.15,
+  "music": true,
+  "captions": "bold",
+  "transition": "push",
+  "cover": "hook@1.2",
+  "defaults": "0.6",
+  "watermark": false,
+  "brand": {
+    "accent": "#c8281e"
+  },
+  "heard": {
+    "A hundred": [
+      "100"
+    ],
+    "Karsova": [
+      "Car Silva",
+      "Carsova",
+      "Karsova"
+    ],
+    "Suyan": [
+      "Suian"
+    ],
+    "truces": [
+      "trusses"
+    ],
+    "allowed": [
+      "aloud"
+    ]
+  },
+  "targetSeconds": 32
+}
